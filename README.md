@@ -4,7 +4,6 @@ Aplicativo web de lista de tarefas (*To-Do*) desenvolvido com **React**, **TypeS
 
 ## Demo
 
-- Vercel: https://to-do-app-kappa-indol.vercel.app
 - Site pessoal: https://karthur.com.br/todoapp/index.html
 
 ## Tecnologias
